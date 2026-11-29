@@ -77,16 +77,16 @@ const PROJECT_DESCRIPTIONS = {
     "Auto2000 aftersales reminder analysis: PKB/SO integration, T-Care scheduling, 751 follow-up targets, delivery/contact verification, and Power BI actions.",
 
   "customer-retention-prediction":
-    "Automotive aftersales thesis: 180-day, end-of-month and 210-day retention definitions; XGBoost 210-day test F1 0.7551 and ROC-AUC 0.7272.",
+    "Automotive aftersales thesis comparing 180-day, end-of-month, and 210-day retention definitions. Best tested model: XGBoost (210 days), with 78.63% accuracy, F1-score 0.8551, and ROC-AUC 0.8272.",
 
   "customer-review-analytics":
     "Customer feedback analytics for aftersales monitoring: Google Reviews sentiment, service-category and multi-aspect classification, and interactive Power BI reporting.",
 
   "financial-buddy-data-warehouse":
-    "Financial data warehouse and analytics project using MySQL, Pentaho ETL, dimensional modeling, and reporting.",
+    "Financial analytics project with a dimensional warehouse design, 7 Pentaho ETL workflows, and income, expense, balance, and trend reporting using MySQL.",
 
   "merdeka-curriculum-sentiment-network-analysis":
-    "Sentiment and social network analysis of public discussion about the Merdeka Curriculum on X.",
+    "Published research analyzing 16,455 tweets about the Merdeka Curriculum on X through sentiment classification, discussion trends, and social network analysis.",
 
   "legal-judgment-information-extraction":
     "Legal information extraction from Indonesian court decisions using rule-based methods and transformer models.",
@@ -626,6 +626,39 @@ function getGalleryItems(gallery) {
   });
 }
 
+// =============================
+// SELECTED WORK IMAGE GALLERIES
+// =============================
+
+function openSelectedWorkImage(button) {
+  const gallery = button.closest(".selected-work-gallery");
+
+  if (!gallery) {
+    openDocumentModal(button.dataset.file, button.dataset.title);
+    return;
+  }
+
+  const buttons = Array.from(
+    gallery.querySelectorAll(".reminder-preview[data-file]")
+  );
+
+  const galleryItems = buttons.map((item) => ({
+    file: item.dataset.file,
+    title: item.dataset.title || "Project Visualization"
+  }));
+
+  const clickedIndex = buttons.indexOf(button);
+
+  if (clickedIndex < 0) return;
+
+  openDocumentModal(
+    galleryItems[clickedIndex].file,
+    galleryItems[clickedIndex].title,
+    galleryItems,
+    clickedIndex
+  );
+}
+
 function openGalleryPhoto(button) {
   const gallery = button.closest(".organization-gallery");
 
@@ -709,6 +742,8 @@ function initializeDocumentLinks() {
 
       if (button.classList.contains("organization-photo")) {
         openGalleryPhoto(button);
+      } else if (button.closest(".selected-work-gallery")) {
+        openSelectedWorkImage(button);
       } else {
         openDocumentModal(file, title);
       }
