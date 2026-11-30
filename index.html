@@ -11,7 +11,7 @@
   />
 
   <title>Olga Kabsyah Ramadhani | Data Analyst Portfolio</title>
-  <link rel="stylesheet" href="./style.css?v=20261130-selected-work" />
+  <link rel="stylesheet" href="./style.css?v=20261130-expandable-final" />
 </head>
 
 <body>
@@ -293,353 +293,321 @@
         </div>
 
         <!-- PROJECT 01: CUSTOMER REVIEW ANALYTICS -->
-        <article class="featured-project">
-          <div class="featured-image reminder-gallery selected-work-gallery" aria-label="Customer Review Analytics visualizations">
-            <button type="button" class="document-link reminder-preview" data-file="assets/projects/customer-review-analytics.png" data-title="Customer Review Analytics — Cross-Branch Comparison Dashboard" aria-label="Enlarge Cross-Branch Comparison Dashboard">
-              <img src="assets/projects/customer-review-analytics.png" alt="Power BI cross-branch comparison of Google Reviews, ratings, sentiment and service categories" loading="lazy" />
-              <span class="reminder-preview-label">View Cross-Branch Comparison Dashboard ↗</span>
-            </button>
-            <button type="button" class="document-link reminder-preview" data-file="assets/projects/analisis-review-bsdcity.png" data-title="Customer Review Analytics — BSD City Review Analysis" aria-label="Enlarge BSD City Review Analysis">
-              <img src="assets/projects/analisis-review-bsdcity.png" alt="Power BI dashboard showing BSD City review sentiment, rating, service aspects and trends" loading="lazy" />
-              <span class="reminder-preview-label">View BSD City Review Analysis ↗</span>
-            </button>
-          </div>
-          <div class="featured-content">
-            <p class="project-category">CUSTOMER ANALYTICS · NATURAL LANGUAGE PROCESSING · BUSINESS INTELLIGENCE</p>
-            <h3>Customer Review Analytics</h3>
-            <div class="project-case-section project-highlight">
-              <h4>Business Problem</h4>
-              <p>Google Reviews contain valuable customer feedback, but star ratings alone do not explain which service aspects need attention. Reviewing individual comments also makes it difficult for aftersales teams to identify recurring concerns and compare customer experiences across branches and time periods.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Objective</h4>
-              <p>Develop a customer feedback analytics system to classify unstructured reviews and provide interactive dashboards that help the Service Head and Customer Relations Coordinator (CRC) monitor sentiment, explore service-related issues, and identify opportunities for service improvement.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Approach</h4>
-              <p>Developed a customer review analytics workflow integrating Apify, Google Sheets, Python, and Power BI. Applied TF-IDF and XGBoost for sentiment classification, alongside rule-based service-category and multi-aspect analysis, to transform unstructured Google Reviews into structured data. Built interactive dashboards and presented analytical findings to the Service Head and CRC.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Results</h4>
-              <ul class="project-case-list">
-                <li>Collected <strong>6,634 raw Google Reviews</strong> across 7 Auto2000 branches, with <strong>3,467 reviews retained after preprocessing</strong>, including 620 reviews from BSD City.</li>
-                <li>Developed two interactive Power BI dashboard views for cross-branch comparisons and detailed analysis of customer sentiment, ratings, service categories, aspects, and review text.</li>
-                <li>Evaluated the classification methods, with reported F1-scores of <strong>0.87 for sentiment, 0.97 for service category, and 0.95 for multi-aspect analysis</strong>.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Key Insights</h4>
-              <ul class="project-case-list">
-                <li><strong>Customer sentiment:</strong> Of 620 BSD City reviews, 549 were classified as positive, 66 as negative, and 5 as neutral. Despite predominantly positive feedback, some reviews highlighted service-related concerns.</li>
-                <li><strong>Booking and waiting times:</strong> Among the 66 negative-labeled reviews, 34 mentioned service time and 31 mentioned booking, indicating recurring topics worth further investigation.</li>
-                <li><strong>Sentiment classification limitations:</strong> Some reviews containing criticism were classified as positive, showing that automated sentiment labels alone may overlook important customer concerns.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Recommendations</h4>
-              <ul class="project-case-list">
-                <li>Review appointment-to-reception waiting times and differences between promised and actual service completion times.</li>
-                <li>Improve the monitoring of customer inquiries, service progress updates, and communication during delays.</li>
-                <li>Cross-check low-star reviews and mixed-sentiment feedback to help identify customer concerns that automated classification may miss.</li>
-              </ul>
-            </div>
-            <div class="tags"><span>Python</span><span>NLP</span><span>Power BI</span><span>GitHub Actions</span></div>
-            <div class="project-resource-links">
-              <a href="https://github.com/kabsyahr/customer-review-analytics" target="_blank" rel="noopener noreferrer" class="project-link">View Repository →</a>
-            </div>
-          </div>
-        </article>
+        <article class="featured-project selected-work-project" id="featured-project-01">
+<div aria-label="Customer Review Analytics visualizations" class="featured-image reminder-gallery selected-work-gallery">
+<button aria-label="Enlarge Cross-Branch Comparison Dashboard" class="document-link reminder-preview" data-file="assets/projects/customer-review-analytics.png" data-title="Customer Review Analytics — Cross-Branch Comparison Dashboard" type="button">
+<img alt="Power BI cross-branch comparison of Google Reviews, ratings, sentiment and service categories" loading="lazy" src="assets/projects/customer-review-analytics.png"/>
+<span class="reminder-preview-label">View Cross-Branch Comparison Dashboard ↗</span>
+</button>
+<button aria-label="Enlarge BSD City Review Analysis" class="document-link reminder-preview" data-file="assets/projects/analisis-review-bsdcity.png" data-title="Customer Review Analytics — BSD City Review Analysis" type="button">
+<img alt="Power BI dashboard showing BSD City review sentiment, rating, service aspects and trends" loading="lazy" src="assets/projects/analisis-review-bsdcity.png"/>
+<span class="reminder-preview-label">View BSD City Review Analysis ↗</span>
+</button>
+</div>
+<div class="featured-content"><p class="project-category">CUSTOMER ANALYTICS · NATURAL LANGUAGE PROCESSING · BUSINESS INTELLIGENCE</p><h3>Customer Review Analytics</h3><div class="selected-summary"><div class="selected-summary-block"><h4>Business Problem</h4><p>Star ratings alone cannot explain recurring service issues, while manually reviewing customer feedback across multiple branches makes identifying patterns difficult.</p></div><div class="selected-summary-block"><h4>What I Built</h4><p>Developed a Python-based customer review analytics workflow and two interactive Power BI dashboards to analyze sentiment, service categories, and customer feedback.</p></div><div class="selected-summary-block"><h4>Key Results</h4><div class="selected-metrics"><div class="selected-metric"><strong>6,634</strong><span>Raw reviews</span></div><div class="selected-metric"><strong>7</strong><span>Branches</span></div><div class="selected-metric"><strong>2</strong><span>Dashboards</span></div></div></div><div class="selected-summary-block"><h4>Key Insight</h4><p>Among 66 negative-labeled reviews from BSD City, 34 mentioned service time and 31 mentioned booking, highlighting recurring topics requiring further investigation.</p></div></div><div class="tags"><span>Python</span><span>NLP</span><span>Power BI</span><span>GitHub Actions</span></div><div class="selected-actions"><button type="button" class="case-study-toggle" aria-expanded="false" aria-controls="selected-project-detail-01" aria-label="Explore full case study for Customer Review Analytics"><span class="case-study-toggle-label">Explore Full Case Study</span><span class="case-study-toggle-icon" aria-hidden="true">⌄</span></button><div class="project-resource-links">
+<a class="project-link" href="https://github.com/kabsyahr/customer-review-analytics" rel="noopener noreferrer" target="_blank">View Repository →</a>
+</div></div></div>
+<div class="selected-project-details" id="selected-project-detail-01" aria-label="Full case study: Customer Review Analytics" hidden><div class="selected-detail-heading"><span class="selected-detail-kicker">DETAILED PROJECT BREAKDOWN</span><h4>Full Case Study</h4></div><div class="selected-detail-grid"><div class="project-case-section project-highlight">
+<h4>Business Problem</h4>
+<p>Google Reviews contain valuable customer feedback, but star ratings alone do not explain which service aspects need attention. Reviewing individual comments also makes it difficult for aftersales teams to identify recurring concerns and compare customer experiences across branches and time periods.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Objective</h4>
+<p>Develop a customer feedback analytics system to classify unstructured reviews and provide interactive dashboards that help the Service Head and Customer Relations Coordinator (CRC) monitor sentiment, explore service-related issues, and identify opportunities for service improvement.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Approach</h4>
+<p>Developed a customer review analytics workflow integrating Apify, Google Sheets, Python, and Power BI. Applied TF-IDF and XGBoost for sentiment classification, alongside rule-based service-category and multi-aspect analysis, to transform unstructured Google Reviews into structured data. Built interactive dashboards and presented analytical findings to the Service Head and CRC.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Results</h4>
+<ul class="project-case-list">
+<li>Collected <strong>6,634 raw Google Reviews</strong> across 7 Auto2000 branches, with <strong>3,467 reviews retained after preprocessing</strong>, including 620 reviews from BSD City.</li>
+<li>Developed two interactive Power BI dashboard views for cross-branch comparisons and detailed analysis of customer sentiment, ratings, service categories, aspects, and review text.</li>
+<li>Evaluated the classification methods, with reported F1-scores of <strong>0.87 for sentiment, 0.97 for service category, and 0.95 for multi-aspect analysis</strong>.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Key Insights</h4>
+<ul class="project-case-list">
+<li><strong>Customer sentiment:</strong> Of 620 BSD City reviews, 549 were classified as positive, 66 as negative, and 5 as neutral. Despite predominantly positive feedback, some reviews highlighted service-related concerns.</li>
+<li><strong>Booking and waiting times:</strong> Among the 66 negative-labeled reviews, 34 mentioned service time and 31 mentioned booking, indicating recurring topics worth further investigation.</li>
+<li><strong>Sentiment classification limitations:</strong> Some reviews containing criticism were classified as positive, showing that automated sentiment labels alone may overlook important customer concerns.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Recommendations</h4>
+<ul class="project-case-list">
+<li>Review appointment-to-reception waiting times and differences between promised and actual service completion times.</li>
+<li>Improve the monitoring of customer inquiries, service progress updates, and communication during delays.</li>
+<li>Cross-check low-star reviews and mixed-sentiment feedback to help identify customer concerns that automated classification may miss.</li>
+</ul>
+</div></div></div>
+</article>
 
         <!-- PROJECT 02: SERVICE REMINDER ANALYTICS -->
-        <article class="featured-project reverse">
-          <div class="featured-image reminder-gallery selected-work-gallery" aria-label="Service Reminder Analytics visualizations">
-            <button type="button" class="document-link reminder-preview" data-file="assets/projects/service-reminder-overview-2026.png" data-title="Service Reminder Analytics — Reminder Overview" aria-label="Enlarge Reminder Overview">
-              <img src="assets/projects/service-reminder-overview-2026.png" alt="Reminder dashboard showing 7,226 records, scheduling categories and monthly trends" loading="lazy" />
-              <span class="reminder-preview-label">View Reminder Overview ↗</span>
-            </button>
-            <button type="button" class="document-link reminder-preview" data-file="assets/projects/service-reminder-followup-2026.png" data-title="Service Reminder Analytics — Follow-up Action List" aria-label="Enlarge Follow-up Action List">
-              <img src="assets/projects/service-reminder-followup-2026.png" alt="Dashboard presenting 751 reminder targets, data verification needs and next actions" loading="lazy" />
-              <span class="reminder-preview-label">View Follow-up Action List ↗</span>
-            </button>
-          </div>
-          <div class="featured-content">
-            <p class="project-category">BUSINESS ANALYTICS · WORKFLOW AUTOMATION · BUSINESS INTELLIGENCE</p>
-            <h3>Service Reminder Analytics</h3>
-            <div class="project-case-section project-highlight">
-              <h4>Business Problem</h4>
-              <p>The aftersales reminder process involves reviewing customer service histories, determining upcoming service schedules, and coordinating customer follow-ups. Manual outreach, disconnected workshop and sales-order records, and incomplete delivery or contact information made it challenging for branch teams to efficiently prepare and prioritize reminder targets.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Objective</h4>
-              <p>Develop a data-driven service reminder workflow to integrate operational records, identify upcoming service targets, and help the Maintenance Reminder &amp; Appointment (MRA) and Customer Relation Coordinator (CRC) teams organize and prioritize follow-up activities.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Approach</h4>
-              <p>Developed a Python-based workflow integrating workshop service (PKB) and sales-order (SO) records. Applied T-Care and regular-service scheduling rules to identify upcoming service targets, incorporated predictive analytics to support customer prioritization, and implemented data-quality checks for delivery dates and contact information. Generated monthly reminder lists through Google Sheets and developed interactive Power BI dashboards to monitor service schedules and recommended follow-up actions.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Results</h4>
-              <ul class="project-case-list">
-                <li>Developed an integrated reminder workflow and two interactive Power BI dashboard views: <strong>Reminder Overview</strong> and <strong>Follow-up Action List</strong>.</li>
-                <li>Generated <strong>7,226 reminder records</strong> in the overview, consisting of <strong>4,062 T-Care</strong> and <strong>3,164 regular-service</strong> records.</li>
-                <li>Produced <strong>751 reminder targets</strong> in the December 2025 test snapshot, organized into <strong>373 for follow-up preparation</strong>, <strong>369 for delivery-date verification first</strong>, and <strong>9 for contact-information verification first</strong>.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Key Insights</h4>
-              <ul class="project-case-list">
-                <li><strong>Delivery-date completeness:</strong> Of the 751 December targets, 372 (49.5%) relied on estimated scheduling because delivery-date information was unavailable, highlighting the need for verification before confirming T-Care eligibility.</li>
-                <li><strong>Contact-data quality:</strong> Nine targets (1.2%) required contact-format review, including three that also needed delivery-date verification.</li>
-                <li><strong>Follow-up prioritization:</strong> The workflow distinguished 373 targets for follow-up preparation from 378 requiring an initial verification step, providing a structured queue for operational review.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Recommendations</h4>
-              <ul class="project-case-list">
-                <li>Verify missing delivery dates and T-Care eligibility before communicating service benefits or confirming reminder schedules.</li>
-                <li>Review and correct contact information before customer outreach, including cases requiring multiple data-quality checks.</li>
-                <li>Use the prioritized reminder queue to organize follow-up preparation and consistently record contact attempts, booking outcomes, and completed services.</li>
-              </ul>
-            </div>
-            <div class="tags"><span>Python</span><span>Power BI</span><span>XGBoost</span><span>Google Sheets</span></div>
-            <div class="project-resource-links">
-              <a href="https://github.com/kabsyahr/service-reminder-analytics" target="_blank" rel="noopener noreferrer" class="project-link">View Repository →</a>
-            </div>
-          </div>
-        </article>
+        <article class="featured-project selected-work-project" id="featured-project-02">
+<div aria-label="Service Reminder Analytics visualizations" class="featured-image reminder-gallery selected-work-gallery">
+<button aria-label="Enlarge Reminder Overview" class="document-link reminder-preview" data-file="assets/projects/service-reminder-overview-2026.png" data-title="Service Reminder Analytics — Reminder Overview" type="button">
+<img alt="Reminder dashboard showing 7,226 records, scheduling categories and monthly trends" loading="lazy" src="assets/projects/service-reminder-overview-2026.png"/>
+<span class="reminder-preview-label">View Reminder Overview ↗</span>
+</button>
+<button aria-label="Enlarge Follow-up Action List" class="document-link reminder-preview" data-file="assets/projects/service-reminder-followup-2026.png" data-title="Service Reminder Analytics — Follow-up Action List" type="button">
+<img alt="Dashboard presenting 751 reminder targets, data verification needs and next actions" loading="lazy" src="assets/projects/service-reminder-followup-2026.png"/>
+<span class="reminder-preview-label">View Follow-up Action List ↗</span>
+</button>
+</div>
+<div class="featured-content"><p class="project-category">BUSINESS ANALYTICS · WORKFLOW AUTOMATION · BUSINESS INTELLIGENCE</p><h3>Service Reminder Analytics</h3><div class="selected-summary"><div class="selected-summary-block"><h4>Business Problem</h4><p>Disconnected service records, manual follow-ups, and incomplete customer information made it difficult for aftersales teams to prepare reminder targets and prioritize customer outreach.</p></div><div class="selected-summary-block"><h4>What I Built</h4><p>Developed a Python-based service reminder workflow integrating workshop and sales-order data, applying service scheduling rules, and providing two Power BI dashboards for monitoring and follow-up planning.</p></div><div class="selected-summary-block"><h4>Key Results</h4><div class="selected-metrics"><div class="selected-metric"><strong>7,226</strong><span>Reminder records</span></div><div class="selected-metric"><strong>751</strong><span>December targets</span></div><div class="selected-metric"><strong>2</strong><span>Dashboards</span></div></div></div><div class="selected-summary-block"><h4>Key Insight</h4><p>Of 751 reminder targets in December 2025, 372 (49.5%) required delivery-date verification, highlighting data completeness as a key consideration before customer follow-up.</p></div></div><div class="tags"><span>Python</span><span>Power BI</span><span>XGBoost</span><span>Google Sheets</span></div><div class="selected-actions"><button type="button" class="case-study-toggle" aria-expanded="false" aria-controls="selected-project-detail-02" aria-label="Explore full case study for Service Reminder Analytics"><span class="case-study-toggle-label">Explore Full Case Study</span><span class="case-study-toggle-icon" aria-hidden="true">⌄</span></button><div class="project-resource-links">
+<a class="project-link" href="https://github.com/kabsyahr/service-reminder-analytics" rel="noopener noreferrer" target="_blank">View Repository →</a>
+</div></div></div>
+<div class="selected-project-details" id="selected-project-detail-02" aria-label="Full case study: Service Reminder Analytics" hidden><div class="selected-detail-heading"><span class="selected-detail-kicker">DETAILED PROJECT BREAKDOWN</span><h4>Full Case Study</h4></div><div class="selected-detail-grid"><div class="project-case-section project-highlight">
+<h4>Business Problem</h4>
+<p>The aftersales reminder process involves reviewing customer service histories, determining upcoming service schedules, and coordinating customer follow-ups. Manual outreach, disconnected workshop and sales-order records, and incomplete delivery or contact information made it challenging for branch teams to efficiently prepare and prioritize reminder targets.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Objective</h4>
+<p>Develop a data-driven service reminder workflow to integrate operational records, identify upcoming service targets, and help the Maintenance Reminder &amp; Appointment (MRA) and Customer Relation Coordinator (CRC) teams organize and prioritize follow-up activities.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Approach</h4>
+<p>Developed a Python-based workflow integrating workshop service (PKB) and sales-order (SO) records. Applied T-Care and regular-service scheduling rules to identify upcoming service targets, incorporated predictive analytics to support customer prioritization, and implemented data-quality checks for delivery dates and contact information. Generated monthly reminder lists through Google Sheets and developed interactive Power BI dashboards to monitor service schedules and recommended follow-up actions.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Results</h4>
+<ul class="project-case-list">
+<li>Developed an integrated reminder workflow and two interactive Power BI dashboard views: <strong>Reminder Overview</strong> and <strong>Follow-up Action List</strong>.</li>
+<li>Generated <strong>7,226 reminder records</strong> in the overview, consisting of <strong>4,062 T-Care</strong> and <strong>3,164 regular-service</strong> records.</li>
+<li>Produced <strong>751 reminder targets</strong> in the December 2025 test snapshot, organized into <strong>373 for follow-up preparation</strong>, <strong>369 for delivery-date verification first</strong>, and <strong>9 for contact-information verification first</strong>.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Key Insights</h4>
+<ul class="project-case-list">
+<li><strong>Delivery-date completeness:</strong> Of the 751 December targets, 372 (49.5%) relied on estimated scheduling because delivery-date information was unavailable, highlighting the need for verification before confirming T-Care eligibility.</li>
+<li><strong>Contact-data quality:</strong> Nine targets (1.2%) required contact-format review, including three that also needed delivery-date verification.</li>
+<li><strong>Follow-up prioritization:</strong> The workflow distinguished 373 targets for follow-up preparation from 378 requiring an initial verification step, providing a structured queue for operational review.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Recommendations</h4>
+<ul class="project-case-list">
+<li>Verify missing delivery dates and T-Care eligibility before communicating service benefits or confirming reminder schedules.</li>
+<li>Review and correct contact information before customer outreach, including cases requiring multiple data-quality checks.</li>
+<li>Use the prioritized reminder queue to organize follow-up preparation and consistently record contact attempts, booking outcomes, and completed services.</li>
+</ul>
+</div></div></div>
+</article>
 
         <!-- PROJECT 03: SENTIMENT & SOCIAL NETWORK ANALYSIS OF MERDEKA CURRICULUM DISCOURSE ON X -->
-        <article class="featured-project">
-          <div class="featured-image reminder-gallery selected-work-gallery" aria-label="Sentiment &amp; Social Network Analysis of Merdeka Curriculum Discourse on X visualizations">
-            <button type="button" class="document-link reminder-preview" data-file="assets/projects/tren-sentimen.png" data-title="Sentiment &amp; Social Network Analysis of Merdeka Curriculum Discourse on X — Sentiment Trend Over Time" aria-label="Enlarge Sentiment Trend Over Time">
-              <img src="assets/projects/tren-sentimen.png" alt="Sentiment trends for Merdeka Curriculum discussions on X from 2020 to 2024" loading="lazy" />
-              <span class="reminder-preview-label">View Sentiment Trend Over Time ↗</span>
-            </button>
-            <button type="button" class="document-link reminder-preview" data-file="assets/projects/sna-visual.png" data-title="Sentiment &amp; Social Network Analysis of Merdeka Curriculum Discourse on X — Social Network Visualization" aria-label="Enlarge Social Network Visualization">
-              <img src="assets/projects/sna-visual.png" alt="Gephi network visualization of key accounts and connections in the Merdeka Curriculum discussion" loading="lazy" />
-              <span class="reminder-preview-label">View Social Network Visualization ↗</span>
-            </button>
-          </div>
-          <div class="featured-content">
-            <p class="project-category">SOCIAL MEDIA ANALYTICS · NLP · NETWORK ANALYSIS</p>
-            <h3>Sentiment &amp; Social Network Analysis of Merdeka Curriculum Discourse on X</h3>
-            <p class="project-research-note">Published Research — Journal of Advanced Technology and Multidiscipline (JATM), 2025</p>
-            <div class="project-case-section project-highlight">
-              <h4>Business Problem</h4>
-              <p>Public discussions on social media provide valuable insights into how people respond to education policies. However, analyzing sentiment alone does not reveal how information spreads, which accounts are central to discussions, or how different communities interact.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Objective</h4>
-              <p>Analyze public sentiment and communication patterns surrounding Indonesia&#x27;s Merdeka Curriculum on X to understand public responses, identify influential accounts, and provide insights for more informed communication strategies.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Approach</h4>
-              <p>Analyzed 16,455 tweets collected between January 2020 and November 2024 using two complementary approaches. Applied text preprocessing, TF-IDF, SMOTE, and machine learning models to classify public sentiment. Conducted Social Network Analysis using Gephi and centrality metrics to examine interaction patterns, identify influential accounts, and explore connections between communities.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Results</h4>
-              <ul class="project-case-list">
-                <li>Analyzed <strong>16,455 tweets</strong> related to the Merdeka Curriculum across the 2020–2024 period.</li>
-                <li>Compared four machine learning models—SVM, Random Forest, XGBoost, and LightGBM—to evaluate sentiment classification performance.</li>
-                <li>Identified key accounts and communication structures through degree, betweenness, and closeness centrality analysis.</li>
-                <li>Published the research in the <strong>Journal of Advanced Technology and Multidiscipline (JATM), Vol. 4 No. 2, 2025</strong>.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Key Insights</h4>
-              <ul class="project-case-list">
-                <li><strong>Public sentiment:</strong> Discussions were predominantly neutral (69.3%), followed by negative (23.2%) and positive (7.5%) sentiment, indicating that informational and critical conversations outweighed explicitly positive responses.</li>
-                <li><strong>Sentiment trends:</strong> Discussion volume peaked in 2021, with neutral sentiment dominating throughout the observation period and negative sentiment remaining present across subsequent years.</li>
-                <li><strong>Network influence:</strong> Accounts such as @nadiemmakarim, @Kemdikbud_RI, and @collegemenfess were highly central to discussions, while other accounts, including @adekumala and @MasMenteri, played important roles in connecting different parts of the network.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Recommendations</h4>
-              <ul class="project-case-list">
-                <li>Monitor sentiment trends over time to identify changes in public discussion and emerging concerns about policy implementation.</li>
-                <li>Consider both highly visible accounts and accounts connecting different communities when planning public communication and outreach.</li>
-                <li>Combine sentiment monitoring with network analysis to better understand both public responses and the structure of information dissemination.</li>
-              </ul>
-            </div>
-            <div class="tags"><span>Python</span><span>NLP</span><span>Scikit-learn</span><span>NetworkX</span><span>Gephi</span></div>
-            <div class="project-resource-links">
-              <a href="https://github.com/kabsyahr/merdeka-curriculum-sentiment-network-analysis" target="_blank" rel="noopener noreferrer" class="project-link">View Repository →</a>
-              <a href="https://doi.org/10.20473/jatm.v4i2.71938" target="_blank" rel="noopener noreferrer" class="project-link">Read Publication →</a>
-            </div>
-          </div>
-        </article>
+        <article class="featured-project selected-work-project" id="featured-project-03">
+<div aria-label="Sentiment &amp; Social Network Analysis of Merdeka Curriculum Discourse on X visualizations" class="featured-image reminder-gallery selected-work-gallery">
+<button aria-label="Enlarge Sentiment Trend Over Time" class="document-link reminder-preview" data-file="assets/projects/tren-sentimen.png" data-title="Sentiment &amp; Social Network Analysis of Merdeka Curriculum Discourse on X — Sentiment Trend Over Time" type="button">
+<img alt="Sentiment trends for Merdeka Curriculum discussions on X from 2020 to 2024" loading="lazy" src="assets/projects/tren-sentimen.png"/>
+<span class="reminder-preview-label">View Sentiment Trend Over Time ↗</span>
+</button>
+<button aria-label="Enlarge Social Network Visualization" class="document-link reminder-preview" data-file="assets/projects/sna-visual.png" data-title="Sentiment &amp; Social Network Analysis of Merdeka Curriculum Discourse on X — Social Network Visualization" type="button">
+<img alt="Gephi network visualization of key accounts and connections in the Merdeka Curriculum discussion" loading="lazy" src="assets/projects/sna-visual.png"/>
+<span class="reminder-preview-label">View Social Network Visualization ↗</span>
+</button>
+</div>
+<div class="featured-content"><p class="project-category">SOCIAL MEDIA ANALYTICS · NLP · NETWORK ANALYSIS</p><h3>Sentiment &amp; Social Network Analysis of Merdeka Curriculum Discourse on X</h3><p class="project-research-note">Published Research — Journal of Advanced Technology and Multidiscipline (JATM), 2025</p><div class="selected-summary"><div class="selected-summary-block"><h4>Business Problem</h4><p>Sentiment analysis reveals public opinions on social media but does not explain how discussions are connected or which accounts influence information flow.</p></div><div class="selected-summary-block"><h4>What I Built</h4><p>Developed sentiment analysis and social network analysis workflows using Python and Gephi to examine public responses, interaction patterns, and influential accounts in Merdeka Curriculum discussions on X.</p></div><div class="selected-summary-block"><h4>Key Results</h4><div class="selected-metrics"><div class="selected-metric"><strong>16,455</strong><span>Tweets analyzed</span></div><div class="selected-metric"><strong>4</strong><span>ML models compared</span></div><div class="selected-metric"><strong>1</strong><span>Published paper</span></div></div></div><div class="selected-summary-block"><h4>Key Insight</h4><p>Discussions were predominantly neutral (69.3%), while network analysis revealed that highly central accounts were not always the same accounts connecting different communities.</p></div></div><div class="tags"><span>Python</span><span>NLP</span><span>Scikit-learn</span><span>NetworkX</span><span>Gephi</span></div><div class="selected-actions"><button type="button" class="case-study-toggle" aria-expanded="false" aria-controls="selected-project-detail-03" aria-label="Explore full case study for Sentiment &amp; Social Network Analysis of Merdeka Curriculum Discourse on X"><span class="case-study-toggle-label">Explore Full Case Study</span><span class="case-study-toggle-icon" aria-hidden="true">⌄</span></button><div class="project-resource-links">
+<a class="project-link" href="https://github.com/kabsyahr/merdeka-curriculum-sentiment-network-analysis" rel="noopener noreferrer" target="_blank">View Repository →</a>
+<a class="project-link" href="https://doi.org/10.20473/jatm.v4i2.71938" rel="noopener noreferrer" target="_blank">Read Publication →</a>
+</div></div></div>
+<div class="selected-project-details" id="selected-project-detail-03" aria-label="Full case study: Sentiment &amp; Social Network Analysis of Merdeka Curriculum Discourse on X" hidden><div class="selected-detail-heading"><span class="selected-detail-kicker">DETAILED PROJECT BREAKDOWN</span><h4>Full Case Study</h4></div><div class="selected-detail-grid"><div class="project-case-section project-highlight">
+<h4>Business Problem</h4>
+<p>Public discussions on social media provide valuable insights into how people respond to education policies. However, analyzing sentiment alone does not reveal how information spreads, which accounts are central to discussions, or how different communities interact.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Objective</h4>
+<p>Analyze public sentiment and communication patterns surrounding Indonesia's Merdeka Curriculum on X to understand public responses, identify influential accounts, and provide insights for more informed communication strategies.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Approach</h4>
+<p>Analyzed 16,455 tweets collected between January 2020 and November 2024 using two complementary approaches. Applied text preprocessing, TF-IDF, SMOTE, and machine learning models to classify public sentiment. Conducted Social Network Analysis using Gephi and centrality metrics to examine interaction patterns, identify influential accounts, and explore connections between communities.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Results</h4>
+<ul class="project-case-list">
+<li>Analyzed <strong>16,455 tweets</strong> related to the Merdeka Curriculum across the 2020–2024 period.</li>
+<li>Compared four machine learning models—SVM, Random Forest, XGBoost, and LightGBM—to evaluate sentiment classification performance.</li>
+<li>Identified key accounts and communication structures through degree, betweenness, and closeness centrality analysis.</li>
+<li>Published the research in the <strong>Journal of Advanced Technology and Multidiscipline (JATM), Vol. 4 No. 2, 2025</strong>.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Key Insights</h4>
+<ul class="project-case-list">
+<li><strong>Public sentiment:</strong> Discussions were predominantly neutral (69.3%), followed by negative (23.2%) and positive (7.5%) sentiment, indicating that informational and critical conversations outweighed explicitly positive responses.</li>
+<li><strong>Sentiment trends:</strong> Discussion volume peaked in 2021, with neutral sentiment dominating throughout the observation period and negative sentiment remaining present across subsequent years.</li>
+<li><strong>Network influence:</strong> Accounts such as @nadiemmakarim, @Kemdikbud_RI, and @collegemenfess were highly central to discussions, while other accounts, including @adekumala and @MasMenteri, played important roles in connecting different parts of the network.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Recommendations</h4>
+<ul class="project-case-list">
+<li>Monitor sentiment trends over time to identify changes in public discussion and emerging concerns about policy implementation.</li>
+<li>Consider both highly visible accounts and accounts connecting different communities when planning public communication and outreach.</li>
+<li>Combine sentiment monitoring with network analysis to better understand both public responses and the structure of information dissemination.</li>
+</ul>
+</div></div></div>
+</article>
 
         <!-- PROJECT 04: FINANCIAL BUDDY (FINBU): DATA WAREHOUSE & FINANCIAL ANALYTICS -->
-        <article class="featured-project reverse">
-          <div class="featured-image reminder-gallery selected-work-gallery" aria-label="Financial Buddy (FINBU): Data Warehouse &amp; Financial Analytics visualizations">
-            <button type="button" class="document-link reminder-preview" data-file="assets/projects/financial-analytical-dashboard.png" data-title="Financial Buddy (FINBU): Data Warehouse &amp; Financial Analytics — Financial Analytics Dashboard" aria-label="Enlarge Financial Analytics Dashboard">
-              <img src="assets/projects/financial-analytical-dashboard.png" alt="FINBU dashboard displaying income, expenses, balance, and financial trends" loading="lazy" />
-              <span class="reminder-preview-label">View Financial Analytics Dashboard ↗</span>
-            </button>
-            <button type="button" class="document-link reminder-preview" data-file="assets/projects/financial-data-warehouse-schema.png" data-title="Financial Buddy (FINBU): Data Warehouse &amp; Financial Analytics — Financial Data Warehouse Schema" aria-label="Enlarge Financial Data Warehouse Schema">
-              <img src="assets/projects/financial-data-warehouse-schema.png" alt="Financial Buddy dimensional schema with four dimension and four designed fact tables" loading="lazy" />
-              <span class="reminder-preview-label">View Financial Data Warehouse Schema ↗</span>
-            </button>
-          </div>
-          <div class="featured-content">
-            <p class="project-category">DATA ENGINEERING · SQL · FINANCIAL ANALYTICS</p>
-            <h3>Financial Buddy (FINBU): Data Warehouse &amp; Financial Analytics</h3>
-            <div class="project-case-section project-highlight">
-              <h4>Business Problem</h4>
-              <p>Managing personal finances can be challenging for students, particularly when tracking income, expenses, and financial balances across different periods. Transaction records also need to be structured appropriately to support consistent financial reporting and analysis.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Objective</h4>
-              <p>Develop a financial data warehouse that transforms operational transaction data into structured analytical information, supporting financial monitoring and reporting across users, transaction categories, and time periods.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Approach</h4>
-              <p>Designed a dimensional data warehouse using MySQL and developed ETL workflows with Pentaho Data Integration. Extracted and transformed financial records, integrated related data through lookups, generated surrogate keys, and organized the results into dimension and fact tables. Used the structured data to support financial dashboards and period-based reporting.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Results</h4>
-              <ul class="project-case-list">
-                <li>Designed a financial data warehouse with <strong>4 dimension tables</strong> (users, transaction categories, top-up information, and time) and <strong>4 fact tables in the schema design</strong> (financial analysis, transaction records, financial status, and transaction history).</li>
-                <li>Developed <strong>7 ETL transformation workflows</strong> using Pentaho Data Integration to process and organize financial data.</li>
-                <li>Produced analytical reporting views covering income, expenses, balances, monthly and yearly trends, daily activity, and transaction categories.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Key Insights</h4>
-              <ul class="project-case-list">
-                <li><strong>Financial trends:</strong> Period-based reporting revealed uneven income and expense patterns, including periods with concentrated income activity.</li>
-                <li><strong>Income composition:</strong> Category-level analysis highlighted how financial inflows could be concentrated in particular transaction categories.</li>
-                <li><strong>Analytical structure:</strong> Organizing operational records into dimensional tables supported financial analysis across different periods and transaction categories.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Recommendations</h4>
-              <ul class="project-case-list">
-                <li>Use monthly and category-level reporting to identify unusual financial changes and support more informed budgeting decisions.</li>
-                <li>Monitor income, expenses, and balances together to better understand financial conditions rather than relying on individual transaction records.</li>
-                <li>Extend the reporting system with budget tracking, spending alerts, and more detailed financial trend analysis.</li>
-              </ul>
-            </div>
-            <div class="tags"><span>SQL</span><span>MySQL</span><span>Pentaho</span><span>ETL</span><span>Data Warehouse</span></div>
-            <div class="project-resource-links">
-              <a href="https://github.com/kabsyahr/financial-buddy-data-warehouse" target="_blank" rel="noopener noreferrer" class="project-link">View Repository →</a>
-            </div>
-          </div>
-        </article>
+        <article class="featured-project selected-work-project" id="featured-project-04">
+<div aria-label="Financial Buddy (FINBU): Data Warehouse &amp; Financial Analytics visualizations" class="featured-image reminder-gallery selected-work-gallery">
+<button aria-label="Enlarge Financial Analytics Dashboard" class="document-link reminder-preview" data-file="assets/projects/financial-analytical-dashboard.png" data-title="Financial Buddy (FINBU): Data Warehouse &amp; Financial Analytics — Financial Analytics Dashboard" type="button">
+<img alt="FINBU dashboard displaying income, expenses, balance, and financial trends" loading="lazy" src="assets/projects/financial-analytical-dashboard.png"/>
+<span class="reminder-preview-label">View Financial Analytics Dashboard ↗</span>
+</button>
+<button aria-label="Enlarge Financial Data Warehouse Schema" class="document-link reminder-preview" data-file="assets/projects/financial-data-warehouse-schema.png" data-title="Financial Buddy (FINBU): Data Warehouse &amp; Financial Analytics — Financial Data Warehouse Schema" type="button">
+<img alt="Financial Buddy dimensional schema with four dimension and four designed fact tables" loading="lazy" src="assets/projects/financial-data-warehouse-schema.png"/>
+<span class="reminder-preview-label">View Financial Data Warehouse Schema ↗</span>
+</button>
+</div>
+<div class="featured-content"><p class="project-category">DATA ENGINEERING · SQL · FINANCIAL ANALYTICS</p><h3>Financial Buddy (FINBU): Data Warehouse &amp; Financial Analytics</h3><div class="selected-summary"><div class="selected-summary-block"><h4>Business Problem</h4><p>Financial transaction records require structured data management to support consistent tracking of income, expenses, and balances across different time periods.</p></div><div class="selected-summary-block"><h4>What I Built</h4><p>Designed a MySQL-based dimensional data warehouse and developed ETL workflows using Pentaho Data Integration to transform financial transaction data into structured reporting and analytical views.</p></div><div class="selected-summary-block"><h4>Key Results</h4><div class="selected-metrics"><div class="selected-metric"><strong>4</strong><span>Dimension tables</span></div><div class="selected-metric"><strong>4</strong><span>Fact tables designed</span></div><div class="selected-metric"><strong>7</strong><span>ETL workflows</span></div></div></div><div class="selected-summary-block"><h4>Key Insight</h4><p>Dimensional data modeling enabled consistent analysis of income, expenses, and financial balances across transaction categories and time periods, helping reveal uneven financial patterns.</p></div></div><div class="tags"><span>SQL</span><span>MySQL</span><span>Pentaho</span><span>ETL</span><span>Data Warehouse</span></div><div class="selected-actions"><button type="button" class="case-study-toggle" aria-expanded="false" aria-controls="selected-project-detail-04" aria-label="Explore full case study for Financial Buddy (FINBU): Data Warehouse &amp; Financial Analytics"><span class="case-study-toggle-label">Explore Full Case Study</span><span class="case-study-toggle-icon" aria-hidden="true">⌄</span></button><div class="project-resource-links">
+<a class="project-link" href="https://github.com/kabsyahr/financial-buddy-data-warehouse" rel="noopener noreferrer" target="_blank">View Repository →</a>
+</div></div></div>
+<div class="selected-project-details" id="selected-project-detail-04" aria-label="Full case study: Financial Buddy (FINBU): Data Warehouse &amp; Financial Analytics" hidden><div class="selected-detail-heading"><span class="selected-detail-kicker">DETAILED PROJECT BREAKDOWN</span><h4>Full Case Study</h4></div><div class="selected-detail-grid"><div class="project-case-section project-highlight">
+<h4>Business Problem</h4>
+<p>Managing personal finances can be challenging for students, particularly when tracking income, expenses, and financial balances across different periods. Transaction records also need to be structured appropriately to support consistent financial reporting and analysis.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Objective</h4>
+<p>Develop a financial data warehouse that transforms operational transaction data into structured analytical information, supporting financial monitoring and reporting across users, transaction categories, and time periods.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Approach</h4>
+<p>Designed a dimensional data warehouse using MySQL and developed ETL workflows with Pentaho Data Integration. Extracted and transformed financial records, integrated related data through lookups, generated surrogate keys, and organized the results into dimension and fact tables. Used the structured data to support financial dashboards and period-based reporting.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Results</h4>
+<ul class="project-case-list">
+<li>Designed a financial data warehouse with <strong>4 dimension tables</strong> (users, transaction categories, top-up information, and time) and <strong>4 fact tables in the schema design</strong> (financial analysis, transaction records, financial status, and transaction history).</li>
+<li>Developed <strong>7 ETL transformation workflows</strong> using Pentaho Data Integration to process and organize financial data.</li>
+<li>Produced analytical reporting views covering income, expenses, balances, monthly and yearly trends, daily activity, and transaction categories.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Key Insights</h4>
+<ul class="project-case-list">
+<li><strong>Financial trends:</strong> Period-based reporting revealed uneven income and expense patterns, including periods with concentrated income activity.</li>
+<li><strong>Income composition:</strong> Category-level analysis highlighted how financial inflows could be concentrated in particular transaction categories.</li>
+<li><strong>Analytical structure:</strong> Organizing operational records into dimensional tables supported financial analysis across different periods and transaction categories.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Recommendations</h4>
+<ul class="project-case-list">
+<li>Use monthly and category-level reporting to identify unusual financial changes and support more informed budgeting decisions.</li>
+<li>Monitor income, expenses, and balances together to better understand financial conditions rather than relying on individual transaction records.</li>
+<li>Extend the reporting system with budget tracking, spending alerts, and more detailed financial trend analysis.</li>
+</ul>
+</div></div></div>
+</article>
 
         <!-- PROJECT 05: CUSTOMER RETENTION PREDICTION -->
-        <article class="featured-project">
-          <div class="featured-image reminder-gallery selected-work-gallery" aria-label="Customer Retention Prediction visualizations">
-            <button type="button" class="document-link reminder-preview" data-file="assets/projects/model-performance-comparison.png" data-title="Customer Retention Prediction — Model Performance Comparison" aria-label="Enlarge Model Performance Comparison">
-              <img src="assets/projects/model-performance-comparison.png" alt="Final test metrics across 180-day, end-of-month, and 210-day retention scenarios" loading="lazy" />
-              <span class="reminder-preview-label">View Model Performance Comparison ↗</span>
-            </button>
-            <button type="button" class="document-link reminder-preview" data-file="assets/projects/shap-fe.png" data-title="Customer Retention Prediction — SHAP Feature Importance — XGBoost (210 Days)" aria-label="Enlarge SHAP Feature Importance — XGBoost (210 Days)">
-              <img src="assets/projects/shap-fe.png" alt="Global SHAP feature importance for XGBoost 210-day customer retention predictions" loading="lazy" />
-              <span class="reminder-preview-label">View SHAP Feature Importance — XGBoost (210 Days) ↗</span>
-            </button>
-          </div>
-          <div class="featured-content">
-            <p class="project-category">PREDICTIVE ANALYTICS · CUSTOMER ANALYTICS · MACHINE LEARNING</p>
-            <h3>Customer Retention Prediction</h3>
-            <p class="project-research-note">Undergraduate Thesis — Universitas Airlangga, 2026</p>
-            <div class="project-case-section project-highlight">
-              <h4>Business Problem</h4>
-              <p>Aftersales service reminders follow scheduled maintenance intervals, but customers may return at different times depending on vehicle usage and service needs. A fixed retention window may classify customers who return slightly later as non-retained, making it important to understand how different time thresholds affect retention analysis.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Objective</h4>
-              <p>Develop and evaluate predictive models to identify whether vehicles are likely to return for aftersales service, compare different retention periods, and determine which historical service factors contribute most to the predictions.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Approach</h4>
-              <p>Processed historical workshop service transactions from Auto2000 Kenjeran covering November 2023 to December 2025. Defined three retention scenarios (180 days, end-of-month, and 210 days), developed behavioral features from service histories, and compared Random Forest, XGBoost, and CatBoost. Applied SHAP-based feature selection and hyperparameter optimization to evaluate model performance and interpret key predictive factors.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Results</h4>
-              <ul class="project-case-list">
-                <li>Integrated and processed historical workshop records from <strong>26 monthly datasets</strong>.</li>
-                <li>Evaluated three retention definitions using eligible transaction observations from each scenario.</li>
-                <li>Identified <strong>XGBoost under the 210-day scenario</strong> as the best-performing tested configuration, achieving <strong>78.63% accuracy, an F1-score of 0.8551, and ROC-AUC of 0.8272</strong>.</li>
-                <li>Analyzed feature importance and prediction errors to understand factors associated with return visits.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Key Insights</h4>
-              <ul class="project-case-list">
-                <li><strong>Retention definitions:</strong> The observed retained share increased from 49.73% under the 180-day definition to 60.63% under the 210-day definition, showing that the selected observation window affects how return visits are classified.</li>
-                <li><strong>Customer behavior:</strong> Loyalty Score, Kilometer, and Recency Days ranked among the most influential features, highlighting the predictive value of service history and vehicle usage.</li>
-                <li><strong>Prediction errors:</strong> False positives and false negatives showed that predictive results require further validation before being used to support customer follow-up decisions.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Recommendations</h4>
-              <ul class="project-case-list">
-                <li>Consider monitoring vehicles returning between days 181 and 210 as a separate segment for further retention analysis.</li>
-                <li>Use historical service frequency, time between visits, and vehicle mileage as additional information when evaluating customer return patterns.</li>
-                <li>Validate predictions against future service records and monitor actual follow-up outcomes before applying predictive scores to operational decisions.</li>
-              </ul>
-            </div>
-            <div class="tags"><span>Python</span><span>XGBoost</span><span>CatBoost</span><span>SHAP</span><span>Optuna</span></div>
-            <div class="project-resource-links">
-              <a href="https://github.com/kabsyahr/customer-retention-prediction" target="_blank" rel="noopener noreferrer" class="project-link">View Repository →</a>
-            </div>
-          </div>
-        </article>
+        <article class="featured-project selected-work-project" id="featured-project-05">
+<div aria-label="Customer Retention Prediction visualizations" class="featured-image reminder-gallery selected-work-gallery">
+<button aria-label="Enlarge Model Performance Comparison" class="document-link reminder-preview" data-file="assets/projects/model-performance-comparison.png" data-title="Customer Retention Prediction — Model Performance Comparison" type="button">
+<img alt="Final test metrics across 180-day, end-of-month, and 210-day retention scenarios" loading="lazy" src="assets/projects/model-performance-comparison.png"/>
+<span class="reminder-preview-label">View Model Performance Comparison ↗</span>
+</button>
+<button aria-label="Enlarge SHAP Feature Importance — XGBoost (210 Days)" class="document-link reminder-preview" data-file="assets/projects/shap-fe.png" data-title="Customer Retention Prediction — SHAP Feature Importance — XGBoost (210 Days)" type="button">
+<img alt="Global SHAP feature importance for XGBoost 210-day customer retention predictions" loading="lazy" src="assets/projects/shap-fe.png"/>
+<span class="reminder-preview-label">View SHAP Feature Importance — XGBoost (210 Days) ↗</span>
+</button>
+</div>
+<div class="featured-content"><p class="project-category">PREDICTIVE ANALYTICS · CUSTOMER ANALYTICS · MACHINE LEARNING</p><h3>Customer Retention Prediction</h3><p class="project-research-note">Undergraduate Thesis — Universitas Airlangga, 2026</p><div class="selected-summary"><div class="selected-summary-block"><h4>Business Problem</h4><p>Fixed retention windows may misclassify customers who return for aftersales service later than expected, affecting how customer retention is measured and predicted.</p></div><div class="selected-summary-block"><h4>What I Built</h4><p>Developed and evaluated machine learning models using historical service transactions, comparing three retention scenarios and applying SHAP-based feature selection to identify key factors associated with return visits.</p></div><div class="selected-summary-block"><h4>Key Results</h4><div class="selected-metrics"><div class="selected-metric"><strong>78.63%</strong><span>Accuracy</span></div><div class="selected-metric"><strong>0.8551</strong><span>F1-score</span></div><div class="selected-metric"><strong>0.8272</strong><span>ROC-AUC</span></div></div><p class="selected-metric-note">Best tested configuration: XGBoost · 210-day retention scenario</p></div><div class="selected-summary-block"><h4>Key Insight</h4><p>Retention rates varied across observation windows, while Loyalty Score, Kilometer, and Recency Days emerged as influential predictors of customer return behavior.</p></div></div><div class="tags"><span>Python</span><span>XGBoost</span><span>CatBoost</span><span>SHAP</span><span>Optuna</span></div><div class="selected-actions"><button type="button" class="case-study-toggle" aria-expanded="false" aria-controls="selected-project-detail-05" aria-label="Explore full case study for Customer Retention Prediction"><span class="case-study-toggle-label">Explore Full Case Study</span><span class="case-study-toggle-icon" aria-hidden="true">⌄</span></button><div class="project-resource-links">
+<a class="project-link" href="https://github.com/kabsyahr/customer-retention-prediction" rel="noopener noreferrer" target="_blank">View Repository →</a>
+</div></div></div>
+<div class="selected-project-details" id="selected-project-detail-05" aria-label="Full case study: Customer Retention Prediction" hidden><div class="selected-detail-heading"><span class="selected-detail-kicker">DETAILED PROJECT BREAKDOWN</span><h4>Full Case Study</h4></div><div class="selected-detail-grid"><div class="project-case-section project-highlight">
+<h4>Business Problem</h4>
+<p>Aftersales service reminders follow scheduled maintenance intervals, but customers may return at different times depending on vehicle usage and service needs. A fixed retention window may classify customers who return slightly later as non-retained, making it important to understand how different time thresholds affect retention analysis.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Objective</h4>
+<p>Develop and evaluate predictive models to identify whether vehicles are likely to return for aftersales service, compare different retention periods, and determine which historical service factors contribute most to the predictions.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Approach</h4>
+<p>Processed historical workshop service transactions from Auto2000 Kenjeran covering November 2023 to December 2025. Defined three retention scenarios (180 days, end-of-month, and 210 days), developed behavioral features from service histories, and compared Random Forest, XGBoost, and CatBoost. Applied SHAP-based feature selection and hyperparameter optimization to evaluate model performance and interpret key predictive factors.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Results</h4>
+<ul class="project-case-list">
+<li>Integrated and processed historical workshop records from <strong>26 monthly datasets</strong>.</li>
+<li>Evaluated three retention definitions using eligible transaction observations from each scenario.</li>
+<li>Identified <strong>XGBoost under the 210-day scenario</strong> as the best-performing tested configuration, achieving <strong>78.63% accuracy, an F1-score of 0.8551, and ROC-AUC of 0.8272</strong>.</li>
+<li>Analyzed feature importance and prediction errors to understand factors associated with return visits.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Key Insights</h4>
+<ul class="project-case-list">
+<li><strong>Retention definitions:</strong> The observed retained share increased from 49.73% under the 180-day definition to 60.63% under the 210-day definition, showing that the selected observation window affects how return visits are classified.</li>
+<li><strong>Customer behavior:</strong> Loyalty Score, Kilometer, and Recency Days ranked among the most influential features, highlighting the predictive value of service history and vehicle usage.</li>
+<li><strong>Prediction errors:</strong> False positives and false negatives showed that predictive results require further validation before being used to support customer follow-up decisions.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Recommendations</h4>
+<ul class="project-case-list">
+<li>Consider monitoring vehicles returning between days 181 and 210 as a separate segment for further retention analysis.</li>
+<li>Use historical service frequency, time between visits, and vehicle mileage as additional information when evaluating customer return patterns.</li>
+<li>Validate predictions against future service records and monitor actual follow-up outcomes before applying predictive scores to operational decisions.</li>
+</ul>
+</div></div></div>
+</article>
 
         <!-- PROJECT 06: GENERATIVE AI MEDIA FRAMING ANALYSIS -->
-        <article class="featured-project reverse">
-          <div class="featured-image reminder-gallery selected-work-gallery poster-gallery" aria-label="Generative AI Media Framing Analysis visualizations">
-            <button type="button" class="document-link reminder-preview" data-file="assets/projects/poster-framing-media.png" data-title="Generative AI Media Framing Analysis — Generative AI Media Framing — Research Poster" aria-label="Enlarge Generative AI Media Framing — Research Poster">
-              <img src="assets/projects/poster-framing-media.png" alt="Portrait research infographic comparing 169 generative AI news articles from detikcom, CNBC Indonesia, and CNN Indonesia" loading="lazy" />
-              <span class="reminder-preview-label">View Generative AI Media Framing — Research Poster ↗</span>
-            </button>
-          </div>
-          <div class="featured-content">
-            <p class="project-category">MEDIA ANALYTICS · TEXT MINING · CONTENT ANALYSIS</p>
-            <h3>Generative AI Media Framing Analysis</h3>
-            <div class="project-case-section project-highlight">
-              <h4>Business Problem</h4>
-              <p>As generative AI receives increasing media attention, different news outlets may emphasize different topics and present information in different ways. Understanding these patterns requires analyzing both the content of news articles and how information is communicated to readers.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Objective</h4>
-              <p>Analyze and compare generative AI news coverage across three Indonesian online media outlets to identify dominant themes, frequently discussed topics, and differences in language, framing, and editorial presentation.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Approach</h4>
-              <p>Analyzed 169 news articles from detikcom, CNBC Indonesia, and CNN Indonesia. Applied text preprocessing, word-frequency exploration, and thematic content classification across six categories. Compared article distributions and reviewed technical language, headlines, source quotations, layouts, and visual presentation to identify differences across outlets.</p>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Results</h4>
-              <ul class="project-case-list">
-                <li>Analyzed <strong>169 articles</strong> from detikcom (74), CNBC Indonesia (60), and CNN Indonesia (35).</li>
-                <li>Organized the articles into six themes: Innovation, Education, Challenges, Regulation, Social, and Crime.</li>
-                <li>Compared topic distributions, frequently occurring terms, article characteristics, and qualitative media framing across the three outlets.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Key Insights</h4>
-              <ul class="project-case-list">
-                <li><strong>Dominant coverage:</strong> Innovation was the leading theme, accounting for <strong>104 of 169 articles (61.5%)</strong>.</li>
-                <li><strong>Editorial differences:</strong> Education accounted for <strong>27.0%</strong> of detikcom's sample, compared with <strong>3.3%</strong> for CNBC Indonesia and <strong>5.7%</strong> for CNN Indonesia.</li>
-                <li><strong>Media framing:</strong> Although the outlets covered overlapping topics, they differed in technical language, headline styles, source quotations, and visual presentation.</li>
-              </ul>
-            </div>
-            <div class="project-case-section project-highlight">
-              <h4>Recommendations</h4>
-              <ul class="project-case-list">
-                <li>Monitor topic distributions across media outlets to identify differences in coverage priorities.</li>
-                <li>Combine text mining with qualitative content analysis to understand both recurring themes and how they are communicated.</li>
-                <li>Use cross-outlet comparisons to support media monitoring and evidence-based communication research.</li>
-              </ul>
-            </div>
-            <div class="tags"><span>Python</span><span>Pandas</span><span>Text Mining</span><span>Content Analysis</span></div>
-            <div class="project-resource-links">
-              <a href="https://github.com/kabsyahr/generative-ai-media-framing-analysis" target="_blank" rel="noopener noreferrer" class="project-link">View Repository →</a>
-            </div>
-          </div>
-        </article>
+        <article class="featured-project selected-work-project poster-project" id="featured-project-06">
+<div aria-label="Generative AI Media Framing Analysis visualizations" class="featured-image reminder-gallery selected-work-gallery poster-gallery">
+<button aria-label="Enlarge Generative AI Media Framing — Research Poster" class="document-link reminder-preview" data-file="assets/projects/poster-framing-media.png" data-title="Generative AI Media Framing Analysis — Generative AI Media Framing — Research Poster" type="button">
+<img alt="Portrait research infographic comparing 169 generative AI news articles from detikcom, CNBC Indonesia, and CNN Indonesia" loading="lazy" src="assets/projects/poster-framing-media.png"/>
+<span class="reminder-preview-label">View Generative AI Media Framing — Research Poster ↗</span>
+</button>
+</div>
+<div class="featured-content"><p class="project-category">MEDIA ANALYTICS · TEXT MINING · CONTENT ANALYSIS</p><h3>Generative AI Media Framing Analysis</h3><div class="selected-summary"><div class="selected-summary-block"><h4>Business Problem</h4><p>News outlets may emphasize different aspects of generative AI, making it difficult to understand coverage priorities and editorial differences through individual articles alone.</p></div><div class="selected-summary-block"><h4>What I Built</h4><p>Analyzed generative AI news coverage using Python-based text processing, thematic classification, and qualitative content analysis to compare topics and media framing across three Indonesian news outlets.</p></div><div class="selected-summary-block"><h4>Key Results</h4><div class="selected-metrics"><div class="selected-metric"><strong>169</strong><span>Articles analyzed</span></div><div class="selected-metric"><strong>3</strong><span>News outlets</span></div><div class="selected-metric"><strong>6</strong><span>Themes classified</span></div></div></div><div class="selected-summary-block"><h4>Key Insight</h4><p>Innovation dominated coverage (61.5% of articles), while education-related coverage varied substantially across outlets, accounting for 27.0% of detikcom&#x27;s sample versus 3.3% for CNBC Indonesia and 5.7% for CNN Indonesia.</p></div></div><div class="tags"><span>Python</span><span>Pandas</span><span>Text Mining</span><span>Content Analysis</span></div><div class="selected-actions"><button type="button" class="case-study-toggle" aria-expanded="false" aria-controls="selected-project-detail-06" aria-label="Explore full case study for Generative AI Media Framing Analysis"><span class="case-study-toggle-label">Explore Full Case Study</span><span class="case-study-toggle-icon" aria-hidden="true">⌄</span></button><div class="project-resource-links">
+<a class="project-link" href="https://github.com/kabsyahr/generative-ai-media-framing-analysis" rel="noopener noreferrer" target="_blank">View Repository →</a>
+</div></div></div>
+<div class="selected-project-details" id="selected-project-detail-06" aria-label="Full case study: Generative AI Media Framing Analysis" hidden><div class="selected-detail-heading"><span class="selected-detail-kicker">DETAILED PROJECT BREAKDOWN</span><h4>Full Case Study</h4></div><div class="selected-detail-grid"><div class="project-case-section project-highlight">
+<h4>Business Problem</h4>
+<p>As generative AI receives increasing media attention, different news outlets may emphasize different topics and present information in different ways. Understanding these patterns requires analyzing both the content of news articles and how information is communicated to readers.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Objective</h4>
+<p>Analyze and compare generative AI news coverage across three Indonesian online media outlets to identify dominant themes, frequently discussed topics, and differences in language, framing, and editorial presentation.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Approach</h4>
+<p>Analyzed 169 news articles from detikcom, CNBC Indonesia, and CNN Indonesia. Applied text preprocessing, word-frequency exploration, and thematic content classification across six categories. Compared article distributions and reviewed technical language, headlines, source quotations, layouts, and visual presentation to identify differences across outlets.</p>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Results</h4>
+<ul class="project-case-list">
+<li>Analyzed <strong>169 articles</strong> from detikcom (74), CNBC Indonesia (60), and CNN Indonesia (35).</li>
+<li>Organized the articles into six themes: Innovation, Education, Challenges, Regulation, Social, and Crime.</li>
+<li>Compared topic distributions, frequently occurring terms, article characteristics, and qualitative media framing across the three outlets.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Key Insights</h4>
+<ul class="project-case-list">
+<li><strong>Dominant coverage:</strong> Innovation was the leading theme, accounting for <strong>104 of 169 articles (61.5%)</strong>.</li>
+<li><strong>Editorial differences:</strong> Education accounted for <strong>27.0%</strong> of detikcom's sample, compared with <strong>3.3%</strong> for CNBC Indonesia and <strong>5.7%</strong> for CNN Indonesia.</li>
+<li><strong>Media framing:</strong> Although the outlets covered overlapping topics, they differed in technical language, headline styles, source quotations, and visual presentation.</li>
+</ul>
+</div>
+<div class="project-case-section project-highlight">
+<h4>Recommendations</h4>
+<ul class="project-case-list">
+<li>Monitor topic distributions across media outlets to identify differences in coverage priorities.</li>
+<li>Combine text mining with qualitative content analysis to understand both recurring themes and how they are communicated.</li>
+<li>Use cross-outlet comparisons to support media monitoring and evidence-based communication research.</li>
+</ul>
+</div></div></div>
+</article>
       </div>
     </section>
 
@@ -1549,7 +1517,7 @@
     </div>
   </div>
 
-  <script src="./script.js?v=20261109-final"></script>
+  <script src="./script.js?v=20261130-expandable-final"></script>
 
 </body>
 </html>

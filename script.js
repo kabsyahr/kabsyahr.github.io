@@ -842,3 +842,27 @@ document.addEventListener("keydown", (event) => {
 initializeFilters();
 initializeDocumentLinks();
 loadProjects();
+
+
+// =============================
+// EXPANDABLE SELECTED WORK CASE STUDIES
+// =============================
+function initializeSelectedWorkDetails() {
+  document.querySelectorAll("#projects .case-study-toggle").forEach((button) => {
+    const detailId = button.getAttribute("aria-controls");
+    const detail = detailId ? document.getElementById(detailId) : null;
+    if (!detail) return;
+    button.addEventListener("click", () => {
+      const isExpanded = button.getAttribute("aria-expanded") === "true";
+      const nextExpanded = !isExpanded;
+      detail.hidden = !nextExpanded;
+      button.setAttribute("aria-expanded", String(nextExpanded));
+      const label = button.querySelector(".case-study-toggle-label");
+      if (label) label.textContent = nextExpanded ? "Hide Full Case Study" : "Explore Full Case Study";
+      const title = button.closest(".selected-work-project")?.querySelector("h3")?.textContent?.trim() || "project";
+      button.setAttribute("aria-label", `${nextExpanded ? "Hide" : "Explore"} full case study for ${title}`);
+    });
+  });
+}
+
+initializeSelectedWorkDetails();
