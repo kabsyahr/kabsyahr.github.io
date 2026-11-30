@@ -798,3 +798,35 @@ footer { padding: 28px 0; background: #050c16; border-top: 1px solid var(--borde
   #projects .case-study-toggle,
   #projects .case-study-toggle-icon { transition:none; }
 }
+
+/* =========================================================
+   SELECTED WORK DETAIL FIX — 30 NOV 2026
+   Independent columns avoid giant empty rows when narratives differ in length.
+   Bold inline emphasis never forces a new line.
+   ========================================================= */
+#projects .selected-detail-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:start;
+  gap:clamp(28px,4vw,60px);
+}
+#projects .selected-detail-column {
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:24px;
+}
+#projects .selected-detail-grid .project-case-section {
+  margin:0;
+  align-self:stretch;
+}
+#projects .selected-detail-grid .project-case-section strong {
+  display:inline;
+  font-size:inherit;
+  line-height:inherit;
+  font-weight:700;
+}
+@media (max-width:980px) {
+  #projects .selected-detail-grid { grid-template-columns:minmax(0,1fr); gap:23px; }
+  #projects .selected-detail-column { gap:23px; }
+}
