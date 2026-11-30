@@ -11,7 +11,7 @@
   />
 
   <title>Olga Kabsyah Ramadhani | Data Analyst Portfolio</title>
-  <link rel="stylesheet" href="./style.css?v=20261130-recognition-credentials-final" />
+  <link rel="stylesheet" href="./style.css?v=20261130-contact-panel-final" />
 </head>
 
 <body>
@@ -1275,12 +1275,15 @@
 
         <div class="contact-buttons">
 
-          <a
-            href="mailto:olgakabs14@gmail.com"
-            class="btn btn-primary"
+          <button
+            type="button"
+            class="btn btn-primary contact-email-toggle"
+            id="contact-email-toggle"
+            aria-expanded="false"
+            aria-controls="contact-email-panel"
           >
             Email Me
-          </a>
+          </button>
 
           <a
             href="https://www.linkedin.com/in/olga-kabsyah-ramadhani"
@@ -1300,6 +1303,26 @@
             GitHub
           </a>
 
+        </div>
+
+        <!-- Revealed only when Email Me is clicked. -->
+        <div
+          class="contact-email-panel"
+          id="contact-email-panel"
+          aria-label="Contact email options"
+          hidden
+        >
+          <p class="contact-email-caption">CONTACT EMAIL</p>
+          <p class="contact-email-address" id="contact-email-address">olgakabs14@gmail.com</p>
+          <div class="contact-email-actions">
+            <button type="button" class="contact-email-action" id="contact-copy-email">
+              Copy Email
+            </button>
+            <a class="contact-email-action contact-email-compose" href="mailto:olgakabs14@gmail.com">
+              Compose Email
+            </a>
+          </div>
+          <p class="contact-email-feedback" id="contact-email-feedback" role="status" aria-live="polite"></p>
         </div>
       </div>
     </section>
@@ -1354,7 +1377,7 @@
     </div>
   </div>
 
-  <script src="./script.js?v=20261130-expandable-final"></script>
+  <script src="./script.js?v=20261130-contact-panel-final"></script>
 
 </body>
 </html>

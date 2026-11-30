@@ -908,3 +908,80 @@ footer { padding: 28px 0; background: #050c16; border-top: 1px solid var(--borde
   #achievements .recognition-row { grid-template-columns: 36px minmax(0,1fr); gap: 13px; }
   #achievements .recognition-index { width: 34px; height: 34px; font-size: .76rem; }
 }
+
+
+/* =========================================================
+   CONTACT EMAIL PANEL — 30 NOV 2026
+   Hidden until Email Me is selected. Scoped to Contact only.
+   ========================================================= */
+.contact-email-toggle { cursor: pointer; border: 0; }
+.contact-email-toggle:focus-visible,
+.contact-email-action:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 3px;
+}
+.contact-email-panel[hidden] { display: none !important; }
+.contact-email-panel {
+  width: min(100%, 430px);
+  margin: 20px auto 0;
+  padding: 22px 24px 18px;
+  text-align: center;
+  color: var(--text);
+  background: rgba(16, 30, 49, .96);
+  border: 1px solid rgba(79, 209, 229, .23);
+  border-radius: 12px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .14);
+}
+.contact-email-caption {
+  color: var(--cyan);
+  font-size: .72rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+}
+.contact-email-panel .contact-email-address {
+  margin: 9px 0 17px;
+  color: var(--white);
+  font-size: clamp(.94rem, 2.8vw, 1.05rem);
+  font-weight: 650;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+.contact-email-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.contact-email-action {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(79, 209, 229, .38);
+  background: rgba(79, 209, 229, .08);
+  color: var(--cyan-soft);
+  cursor: pointer;
+  font: inherit;
+  font-size: .83rem;
+  font-weight: 700;
+  transition: background .2s ease, border-color .2s ease;
+}
+.contact-email-action:hover {
+  background: rgba(79, 209, 229, .16);
+  border-color: var(--cyan);
+}
+.contact-email-compose { background: var(--cyan); color: #041019; border-color: var(--cyan); }
+.contact-email-compose:hover { background: var(--cyan-soft); border-color: var(--cyan-soft); }
+.contact-email-feedback { min-height: 0; margin: 9px 0 0; color: var(--cyan-soft); font-size: .78rem; }
+.contact-email-feedback:empty { display: none; }
+@media (max-width: 430px) {
+  .contact-email-panel { padding: 18px 14px; }
+  .contact-email-actions { flex-direction: column; }
+  .contact-email-action { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contact-email-action { transition: none; }
+}

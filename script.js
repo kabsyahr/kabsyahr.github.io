@@ -895,3 +895,63 @@ function initializeSelectedWorkDetails() {
 }
 
 initializeSelectedWorkDetails();
+
+
+// =============================
+// CONTACT EMAIL PANEL
+// =============================
+function initializeContactEmailPanel() {
+  const toggle = document.getElementById("contact-email-toggle");
+  const panel = document.getElementById("contact-email-panel");
+  const copyButton = document.getElementById("contact-copy-email");
+  const feedback = document.getElementById("contact-email-feedback");
+  const address = document.getElementById("contact-email-address");
+
+  if (!toggle || !panel || !copyButton || !feedback || !address) return;
+
+  toggle.addEventListener("click", () => {
+    const opening = panel.hidden;
+    panel.hidden = !opening;
+    toggle.setAttribute("aria-expanded", String(opening));
+    feedback.textContent = "";
+    copyButton.textContent = "Copy Email";
+    if (opening) copyButton.focus();
+  });
+
+  copyButton.addEventListener("click", async () => {
+    const email = address.textContent.trim();
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(email);
+      } else {
+        // Fallback for browsers without Clipboard API.
+        const temp = document.createElement("textarea");
+        temp.value = email;
+        temp.style.position = "fixed";
+        temp.style.opacity = "0";
+        document.body.appendChild(temp);
+        temp.select();
+        const copied = document.execCommand("copy");
+        temp.remove();
+        if (!copied) throw new Error("Copy not supported");
+      }
+      copyButton.textContent = "Copied!";
+      feedback.textContent = "Email address copied to clipboard.";
+    } catch (error) {
+      feedback.textContent = "Couldn't copy automatically. Please select and copy the email address above.";
+      copyButton.textContent = "Copy Email";
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !panel.hidden) {
+      // Preserve Escape behavior when the existing document modal is active.
+      if (document.getElementById("document-modal")?.classList.contains("open")) return;
+      panel.hidden = true;
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.focus();
+    }
+  });
+}
+
+initializeContactEmailPanel();
