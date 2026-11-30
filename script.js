@@ -58,6 +58,50 @@ const PROJECT_CATEGORY_MAP = {
 };
 
 // =============================
+// CURATED PROJECT DISPLAY & RECRUITER-FIRST ORDER
+// =============================
+// Known projects are shown in this order, independent of GitHub update dates.
+// Newly published repositories still appear afterward, sorted by update date.
+const PROJECT_PRIORITY = [
+  "customer-review-analytics",
+  "service-reminder-analytics",
+  "customer-retention-prediction",
+  "financial-buddy-data-warehouse",
+  "merdeka-curriculum-sentiment-network-analysis",
+  "generative-ai-media-framing-analysis",
+  "axa-customer-risk-profiling",
+  "legal-judgment-information-extraction",
+  "bisindo-sign-language-detection"
+];
+
+const PROJECT_TECH_LABELS = {
+  "customer-review-analytics": "Python · NLP · Power BI",
+  "service-reminder-analytics": "Python · Power BI · Google Sheets",
+  "customer-retention-prediction": "Python · XGBoost · SHAP",
+  "financial-buddy-data-warehouse": "SQL · MySQL · Pentaho",
+  "merdeka-curriculum-sentiment-network-analysis": "Python · NLP · Gephi",
+  "generative-ai-media-framing-analysis": "Python · Pandas · Text Mining",
+  "axa-customer-risk-profiling": "Python · Machine Learning",
+  "legal-judgment-information-extraction": "Python · NLP · Transformers",
+  "bisindo-sign-language-detection": "Python · MediaPipe · YOLOv8"
+};
+
+const PROJECT_DISPLAY_NAMES = {
+  "axa-customer-risk-profiling": "AXA Customer Risk Profiling",
+  "bisindo-sign-language-detection": "BISINDO Sign Language Detection"
+};
+
+function sortProjectsByPriority(projects) {
+  const priorityIndex = new Map(PROJECT_PRIORITY.map((name, index) => [name, index]));
+  return [...projects].sort((a, b) => {
+    const aRank = priorityIndex.get(a.name) ?? Number.MAX_SAFE_INTEGER;
+    const bRank = priorityIndex.get(b.name) ?? Number.MAX_SAFE_INTEGER;
+    if (aRank !== bRank) return aRank - bRank;
+    return new Date(b.updated_at || 0) - new Date(a.updated_at || 0);
+  });
+}
+
+// =============================
 // CATEGORY LABELS
 // =============================
 
@@ -289,12 +333,9 @@ function createProjectCard(repo) {
     repo.description ||
     "Data and technology project available on GitHub.";
 
-  // Display a project-relevant technology summary instead of GitHub's single-language classification.
-  const language = repo.name === "service-reminder-analytics"
-    ? "Python · Power BI · Business Rules"
-    : repo.name === "customer-retention-prediction"
-      ? "Python · XGBoost · SHAP"
-      : (repo.language || "Repository");
+  // Use verified project technologies rather than GitHub's primary file language.
+  const language = PROJECT_TECH_LABELS[repo.name] || repo.language || "Repository";
+  const displayName = PROJECT_DISPLAY_NAMES[repo.name] || formatRepoName(repo.name);
 
   const repositoryURL =
     typeof repo.html_url === "string" &&
@@ -313,7 +354,7 @@ function createProjectCard(repo) {
       </p>
 
       <h3>
-        ${escapeHTML(formatRepoName(repo.name))}
+        ${escapeHTML(displayName)}
       </h3>
 
       <p>
@@ -352,7 +393,7 @@ function renderProjects(projects) {
     return;
   }
 
-  container.innerHTML = projects.map(createProjectCard).join("");
+  container.innerHTML = sortProjectsByPriority(projects).map(createProjectCard).join("");
 
   // Automatically update the Portfolio Projects count.
   // The total follows the projects displayed in All Projects.
@@ -404,19 +445,7 @@ async function loadProjects() {
           !repo.archived
         );
       })
-      .sort((a, b) => {
-        const aKnown = PROJECT_CATEGORY_MAP[a.name] ? 1 : 0;
-        const bKnown = PROJECT_CATEGORY_MAP[b.name] ? 1 : 0;
-
-        if (aKnown !== bKnown) {
-          return bKnown - aKnown;
-        }
-
-        return (
-          new Date(b.updated_at || 0) -
-          new Date(a.updated_at || 0)
-        );
-      });
+      .sort((a, b) => new Date(b.updated_at || 0) - new Date(a.updated_at || 0));
 
     if (filteredRepos.length === 0) {
       console.warn(
